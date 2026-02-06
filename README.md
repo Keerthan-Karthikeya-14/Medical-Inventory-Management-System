@@ -1,9 +1,11 @@
 Inventory Management System
 
-This is a team-based Inventory Management System developed using Spring Boot for the backend and HTML, CSS, JavaScript for the frontend. The system focuses on basic inventory operations with role-based access for Admin and Employee users.
-⚠️ Note: The original package name com.inventory.inventory-backend was invalid. This project uses com.inventory.inventory_backend instead.
+This is a team-based Inventory Management System .
+developed using Spring Boot for the backend and HTML, CSS, JavaScript for the frontend. 
+The system focuses on basic inventory operations with role-based access for Admin and Employee users.
+Note: The original package name com.inventory.inventory-backend was invalid. This project uses com.inventory.inventory_backend instead.
 
-🛠 Technologies Used Backend
+Technologies Used Backend
 
 Java
 
@@ -21,7 +23,7 @@ CSS
 
 JavaScript
 
-📁 Project Structure
+PROJECT STRUCTURE
 
 Backend developed using Spring Boot
 
@@ -33,7 +35,9 @@ Database managed using MySQL Workbench
 
 REST APIs used for communication between frontend and backend
 
-📦 System Modules (3 Modules) 1️⃣ User Management Module
+SYSTEM MODULES (3 Modules)
+
+1️. User Management Module
 
 User Registration
 
@@ -43,7 +47,7 @@ Role-based access (Admin / Employee)
 
 OTP-based password reset
 
-2️⃣ Inventory Management Module
+2️. Inventory Management Module
 
 Add new inventory items
 
@@ -55,7 +59,7 @@ Track low-stock items
 
 Categorize items (e.g., medicines, equipment, supplies)
 
-3️⃣ Dashboard & Access Module
+3️. Dashboard & Access Module
 
 Admin Dashboard
 
@@ -65,7 +69,9 @@ Role-based redirection after login
 
 Session handling using browser localStorage
 
-🔐 User Roles 👑 Admin
+USER ROLES
+
+ 1.Admin
 
 Add and update inventory items
 
@@ -75,7 +81,7 @@ Monitor low-stock alerts
 
 Access Admin Dashboard
 
-👨‍💼 Employee
+2. Employee
 
 View inventory items
 
@@ -83,7 +89,7 @@ Check stock availability
 
 Access Employee Dashboard
 
-🗄️ Database Details
+DATABASE DETAILS
 
 Database Name: inven_db
 
@@ -93,7 +99,8 @@ Main Table: users
 
 Inventory-related tables store item details, quantity, and category
 
-▶️ How to Run the Project Step 1: Start Database
+How to Run the Project :
+Step 1: Start Database
 
 Open MySQL Workbench
 
@@ -117,9 +124,7 @@ Step 3: Open Application
 
 Open browser and visit:
 
-http://localhost:8080/login.html
-
-🔒 Security Note
+Security Note
 
 Session handling is done using browser localStorage
 
@@ -133,9 +138,9 @@ Academic submission
 
 Internship projects
 
-❌ Not recommended for production use
+ Not recommended for production use
 
-👨‍👩‍👦 Team Project
+ TEAM PROJECT
 
 This project is developed as a team project, where:
 
@@ -145,7 +150,7 @@ Frontend development is handled using HTML, CSS, JavaScript
 
 Code is shared and managed using GitHub for collaboration
 
-🎯 Purpose of the Project
+Purpose of the Project
 
 Academic project
 
@@ -153,12 +158,12 @@ Internship submission
 
 Learn Spring Boot & REST APIs
 
-Understand basic Inventory Management
+Understand basic Inventory Management 
 Getting Started
 Reference Documentation
 For further reference, please consider the following sections:
 
-Official Apache Maven documentation 
+Official Apache Maven documentation  
 Spring Boot Maven Plugin Reference Guide
 Create an OCI image
 Spring Web
@@ -171,9 +176,12 @@ Serving Web Content with Spring MVC
 Building REST services with Spring
 Accessing Data with JPA
 Accessing data with MySQL
+
+
 Maven Parent overrides
-Due to Maven's design, elements are inherited from the parent POM to the project POM. While most of the inheritance is fine, it also inherits unwanted elements like <license> and <developers> from the parent. To prevent this, the project POM contains empty overrides for these elements. If you manually switch to a different parent and actually want the inheritance, you need to remove those overrides.
+Due to Maven's design, elements are inherited from the parent POM to the project POM. 
+While most of the inheritance is fine, it also inherits unwanted elements like <license> and <developers> from the parent. 
+To prevent this, the project POM contains empty overrides for these elements.
+If you manually switch to a different parent and actually want the inheritance, you need to remove those overrides.
 
 Team collaboration using GitHub
-
-✅ END
